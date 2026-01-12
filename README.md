@@ -1,9 +1,6 @@
-<<<<<<< HEAD
-# jobTracker
-=======
 # jobTracker — Full‑Stack Job Application Tracker (Kanban + Analytics)
 
-A production‑style, interview‑ready full‑stack app to track job applications with a **Kanban drag‑and‑drop board**, **analytics dashboard**, and **secure auth**.
+A production‑style, a full‑stack app to track job applications with a **Kanban drag‑and‑drop board**, **analytics dashboard**, and **secure auth**.
 
 **Stack**
 - Frontend: React + Vite + TailwindCSS + @dnd-kit + Recharts
@@ -117,32 +114,3 @@ Backend uses `CORS_ORIGIN` if set. In production, set it to your Render static s
 
 ---
 
-## Add this project into your existing repo
-
-If you already have a repo and want to “load” this into it:
-
-1. Copy folders:
-   - `backend/`
-   - `frontend/`
-   - (optional) root `package.json` for `npm run dev` convenience
-2. Install dependencies:
-   ```bash
-   cd backend && npm install
-   cd ../frontend && npm install
-   ```
-3. Set env files:
-   - `backend/.env` from `backend/.env.example`
-   - `frontend/.env` from `frontend/.env.example`
-4. Run:
-   ```bash
-   cd backend && npm start
-   cd ../frontend && npm run dev
-   ```
-
----
-
-## Resume bullets (copy/paste)
-- Built an interview‑ready full‑stack **Job Application Tracker** with **React, TailwindCSS, Node.js/Express, and MongoDB**, featuring **JWT auth**, CRUD workflows, and production‑style architecture.
-- Implemented a **Kanban drag‑and‑drop** pipeline (Applied/Interview/Offer/Rejected) with optimistic UI updates and persistent status sync via REST APIs.
-- Delivered **analytics dashboards** (status distribution + weekly trends) using Recharts; documented deployment to **Render + MongoDB Atlas** with environment‑based configuration.
->>>>>>> 552b805 (Initial commit jobTracker)
